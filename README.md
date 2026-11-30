@@ -1,3 +1,13 @@
+<p align="center">
+  <img
+    src="./README-assets/developer-world.gif"
+    width="100%"
+    alt="Pixel-art developer simulator"
+  />
+</p>
+
+<br/>
+
 <h1 align="center">Dev Arabi</h1>
 
 <p align="center">
